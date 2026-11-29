@@ -17,7 +17,7 @@
 ---
 
 ## 📌 Sobre o Projeto
-O **StudyFlow** é uma aplicação web desenvolvida como projeto acadêmico do curso de Ciência da Computação. O sistema foi projetado a partir de um estudo de caso real focado nas dores de estudantes universitários (como sobrecarga de tarefas, desgaste mental e procrastinação diária).
+O **Focus** é uma aplicação web desenvolvida como projeto acadêmico do curso de Ciência da Computação. O sistema foi projetado a partir de um estudo de caso real focado nas dores de estudantes universitários (como sobrecarga de tarefas, desgaste mental e procrastinação diária).
 
 A solução oferece um ambiente centralizado para organização de entregas, geração de resumos simplificados e sessões de estudo guiadas com incentivo positivo contínuo.
 
