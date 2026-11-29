@@ -57,7 +57,7 @@ A solução oferece um ambiente centralizado para organização de entregas, ger
 ### Passos:
 ```bash
 # 1. Clone o repositório
-git clone [suspicious link removed]
+git clone https://github.com/joao06182008-code/Focus.git
 
 # 2. Acesse a pasta do projeto
 cd studyflow-hub
