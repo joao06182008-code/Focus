@@ -60,15 +60,15 @@ A solução oferece um ambiente centralizado para organização de entregas, ger
 git clone https://github.com/joao06182008-code/Focus.git
 
 # 2. Acesse a pasta do projeto
-cd studyflow-hub
+cd Focus
 
 # 3. Instale as dependências do backend e rode
-cd server
+cd backend
 npm install
 npm run dev
 
 
 # 4. Em outro terminal, rode o frontend
-cd client
+cd frontend
 npm install
 npm start
