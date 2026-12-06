@@ -13,7 +13,7 @@
 | Fabio Renan Gomes Lourenço da Silva | 01877026 |
 | Leonardo Vila Bela  | 01895211 |
 | João Gabriel da Silva Quirino | 01908927 | 
-
+| Nícolas de Almeida Galiza | 01893503 |
 ---
 
 ## 📌 Sobre o Projeto
