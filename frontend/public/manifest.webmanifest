@@ -2,17 +2,24 @@
   "name": "FocoLeve — Estudo Sem Sobrecarga",
   "short_name": "FocoLeve",
   "description": "App mobile 100% offline para vencer a procrastinação com introduções leves, resumos automáticos e alarmes inteligentes.",
-  "start_url": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#F4F6F3",
   "theme_color": "#146C43",
   "icons": [
     {
-      "src": "/icon.svg",
+      "src": "./icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
     }
   ]
 }
